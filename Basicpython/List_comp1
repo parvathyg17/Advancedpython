@@ -1,0 +1,15 @@
+# names = ["James", "Johny", "Riya", "lillu" ,"Jack"]
+# J_names=[name for name in names if "l" in name]
+# print (J_names)
+
+# for name in names:
+#     if "J" in name:
+#         J_names.append(name)
+
+# print(J_names)
+
+animals = ["lion", "monkey", "tiger", "frog", "elephant"]
+filtered_animals=[animal.capitalize() for animal in animals]
+# for animal in animals:
+#     filtered_animals.append(animal.title())
+print(filtered_animals)
